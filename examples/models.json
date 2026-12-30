@@ -1,0 +1,6 @@
+{
+  "chat": "gpt-4o-2024-11-20",
+  "fast": "gpt-4o-mini-2024-07-18",
+  "claude": "claude-sonnet-4-5-20250929",
+  "embed": "text-embedding-3-small"
+}
